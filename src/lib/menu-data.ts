@@ -236,7 +236,7 @@ export const menuItems: MenuItem[] = [
     description: '2 MINI PATACÓN + VASO REFRESCO',
     price: 3.00,
     category: 'combos-personales',
-    image: 'sin-imagen',
+    image: 'combo-maracuchito-img',
     isSpecial: true,
     isAvailable: true
   },
@@ -256,7 +256,7 @@ export const menuItems: MenuItem[] = [
     description: '2 HAMBURGUESAS JUNIOR + PAPAS FRITAS + 2 VASOS DE REFRESCO',
     price: 5.00,
     category: 'combos-personales',
-    image: 'sin-imagen',
+    image: 'combo-pana-img',
     isSpecial: true,
     isAvailable: true
   },
@@ -280,7 +280,7 @@ export const menuItems: MenuItem[] = [
     description: '2 WHOPPER + SERVICIO DE PAPAS + TEQUEÑOS + REFRESCO DE LITRO',
     price: 10.00,
     category: 'combos-familiares',
-    image: 'sin-imagen',
+    image: 'combo-full-img',
     isSpecial: true,
     isAvailable: true
   },

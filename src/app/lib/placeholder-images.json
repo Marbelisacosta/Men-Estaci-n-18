@@ -177,7 +177,7 @@
     {
       "id": "combo-familiar-img",
       "description": "Combo Familiar Estación 18",
-      "imageUrl": "https://i.postimg.cc/fk4Bf4rX/Whats-App-Image-2026-09-24-at-5-18-33-PM.jpg",
+      "imageUrl": "https://i.postimg.cc/L6Y4BKjr/Festin-de-hamburguesas-y-Coca-Cola.png",
       "imageHint": "burger combo"
     },
     {
@@ -209,6 +209,24 @@
       "description": "Combo Street Burger - 2 Hamburguesas con Papas Doradas",
       "imageUrl": "https://i.postimg.cc/Sxb8Wv6J/Doble-hamburguesa-con-patatas-doradas.png",
       "imageHint": "double burger fries combo"
+    },
+    {
+      "id": "combo-maracuchito-img",
+      "description": "Combo Maracuchito - 2 Mini Patacón + Vaso Refresco",
+      "imageUrl": "https://i.postimg.cc/FzmzYM5L/Combo-crujiente-Estacion18-con-refresco-helado-(1).png",
+      "imageHint": "patacon soda combo"
+    },
+    {
+      "id": "combo-pana-img",
+      "description": "Combo Pana - 2 Hamburguesas Junior + Papas + 2 Refrescos",
+      "imageUrl": "https://i.postimg.cc/Hs7v9BjG/503b37b7-2c6e-4faa-b876-6a0380ce3ef0.png",
+      "imageHint": "burger fries combo"
+    },
+    {
+      "id": "combo-full-img",
+      "description": "Combo Full - 2 Whopper + Papas + Tequeños + Refresco 1L",
+      "imageUrl": "https://i.postimg.cc/528xTB7D/Combo-de-hamburguesas-y-Coca-Cola.png",
+      "imageHint": "whoppers fries combo"
     }
   ]
 }

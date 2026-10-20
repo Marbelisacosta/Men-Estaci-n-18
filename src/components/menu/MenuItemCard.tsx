@@ -15,16 +15,15 @@ interface MenuItemCardProps {
   item: MenuItem;
   isSelected?: boolean;
   onSelect?: () => void;
-  exchangeRate: number;
+  exchangeRate?: number;
 }
 
-export function MenuItemCard({ item, isSelected, onSelect, exchangeRate }: MenuItemCardProps) {
+export function MenuItemCard({ item, isSelected, onSelect }: MenuItemCardProps) {
   const [aiDescription, setAiDescription] = useState<string>('');
   const [loading, setLoading] = useState(false);
   const [hasLoadedAi, setHasLoadedAi] = useState(false);
 
   const placeholder = PlaceHolderImages.find(img => img.id === item.image);
-  const priceBs = item.price * exchangeRate;
   const isAvailable = item.isAvailable !== false;
 
   async function fetchDescription(e: React.MouseEvent) {
@@ -101,15 +100,10 @@ export function MenuItemCard({ item, isSelected, onSelect, exchangeRate }: MenuI
       </div>
 
       <CardContent className={`p-3 sm:p-4 ${!isAvailable ? 'text-muted-foreground' : ''}`}>
-        <div className="flex flex-col sm:flex-row justify-between items-start mb-2 gap-1">
-          <h4 className={`font-headline text-[10px] sm:text-base font-bold tracking-tight uppercase leading-tight ${isSelected ? 'text-primary' : isAvailable ? 'text-foreground' : 'text-muted-foreground'}`}>
+        <div className="mb-2">
+          <h4 className={`font-headline text-[11px] sm:text-base font-bold tracking-tight uppercase leading-tight ${isSelected ? 'text-primary' : isAvailable ? 'text-foreground' : 'text-muted-foreground'}`}>
             {item.name}
           </h4>
-          <div className="sm:text-right shrink-0">
-            <p className="text-[8px] sm:text-sm font-black tracking-tighter">
-              BS. {priceBs.toLocaleString('es-VE', { minimumFractionDigits: 2 })}
-            </p>
-          </div>
         </div>
 
         <div className="mb-2 p-1.5 bg-muted/30 rounded-lg border border-border/40 flex gap-1.5">

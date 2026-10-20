@@ -9,14 +9,13 @@ import { MenuItem } from '@/lib/menu-data';
 
 interface OrderFormProps {
   selectedItems?: MenuItem[];
-  exchangeRate: number;
+  exchangeRate?: number;
 }
 
-export function OrderForm({ selectedItems = [], exchangeRate }: OrderFormProps) {
+export function OrderForm({ selectedItems = [] }: OrderFormProps) {
   const [userName, setUserName] = useState('');
   
   const totalPrice = selectedItems.reduce((acc, item) => acc + item.price, 0);
-  const totalBs = totalPrice * exchangeRate;
   const phoneNumber = "584143683914";
 
   function handleSendWhatsApp() {
@@ -26,7 +25,8 @@ export function OrderForm({ selectedItems = [], exchangeRate }: OrderFormProps) 
     const message = `*MI LISTA DE PEDIDO - ESTACIÓN 18*%0A%0A` +
       `*Cliente:* ${userName || 'No especificado'}%0A` +
       `*Productos:*%0A${itemsList}%0A%0A` +
-      `*Total a Pagar:*%0ARef: ${totalPrice.toFixed(2)} (Bs. ${totalBs.toLocaleString('es-VE', { minimumFractionDigits: 2 })})%0A%0A` +
+      `*Total a Pagar:*%0ARef: ${totalPrice.toFixed(2)}%0A` +
+      `_Consulta el precio en Bs. a la tasa de cambio del día._%0A%0A` +
       `¡Hola! Estos son los productos que marqué en el menú digital.%0A%0A` +
       `*¡Muchas gracias por preferirnos!* Esperamos poder servirte nuevamente.`;
     
@@ -81,24 +81,23 @@ export function OrderForm({ selectedItems = [], exchangeRate }: OrderFormProps) 
                   </div>
                   <div className="text-right">
                     <div className="font-mono text-primary font-bold">Ref: {item.price.toFixed(2)}</div>
-                    <div className="text-[9px] text-muted-foreground">Bs. {(item.price * exchangeRate).toLocaleString('es-VE', { minimumFractionDigits: 2 })}</div>
                   </div>
                 </div>
               ))}
             </div>
 
-            <div className="p-8 bg-primary/5">
-              <div className="flex justify-between items-center">
+            <div className="p-6 sm:p-8 bg-primary/5">
+              <div className="flex justify-between items-center mb-2">
                 <div className="flex flex-col">
                   <span className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest">Total Estimado</span>
-                  <span className="text-lg font-headline font-bold text-foreground opacity-80">
-                    Bs. {totalBs.toLocaleString('es-VE', { minimumFractionDigits: 2 })}
-                  </span>
                 </div>
-                <div className="text-4xl font-headline font-bold text-primary">
+                <div className="text-3xl sm:text-4xl font-headline font-bold text-primary">
                   Ref: {totalPrice.toFixed(2)}
                 </div>
               </div>
+              <p className="text-[11px] sm:text-xs text-muted-foreground font-medium italic text-right sm:text-left">
+                * Consulta el precio en Bs. a la tasa de cambio del día.
+              </p>
             </div>
           </div>
         ) : (

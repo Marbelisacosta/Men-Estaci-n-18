@@ -147,8 +147,11 @@ export default function Home() {
 
         {/* Menu Section - Siempre 2 columnas */}
         <section id="menu" className="mb-20 sm:mb-28 scroll-mt-28">
-          <div className="text-center mb-12">
-            <h3 className="font-headline text-3xl sm:text-6xl font-bold mb-4 uppercase tracking-tighter">NUESTRO MENÚ</h3>
+          <div className="text-center mb-10 sm:mb-14">
+            <h3 className="font-headline text-3xl sm:text-6xl font-bold mb-3 uppercase tracking-tighter">NUESTRO MENÚ</h3>
+            <p className="text-[11px] sm:text-base font-bold text-primary tracking-wide uppercase mb-4">
+              Consulta el precio en Bs a la tasa de cambio del día
+            </p>
             <div className="w-16 sm:w-24 h-1.5 sm:h-2.5 bg-primary mx-auto rounded-full mb-8 sm:mb-12" />
             <CategoryTabs onCategoryChange={setSelectedCategory} />
           </div>

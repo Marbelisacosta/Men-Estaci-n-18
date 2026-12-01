@@ -78,19 +78,10 @@ export const menuItems: MenuItem[] = [
   // 2. PERROS & PANES
   // ==========================================
   {
-    id: 'fast-perros-calientes',
-    name: 'PERRO CALIENTE SENCILLO',
-    description: 'DELICIOSO PERRO CALIENTE AL ESTILO ESTACIÓN 18',
-    price: 1.00,
-    category: 'perros-panes',
-    image: 'sin-imagen',
-    isAvailable: true
-  },
-  {
     id: 'fast-pipe-salchicha',
     name: 'PERRO CALIENTE',
     description: 'SALCHICHA DE FULL SABOR',
-    price: 1.50,
+    price: 1.00,
     category: 'perros-panes',
     image: 'pan-salchicha',
     isAvailable: true
@@ -308,7 +299,7 @@ export const menuItems: MenuItem[] = [
     id: 'combo-estacion',
     name: 'COMBO ESTACIÓN',
     description: '2 AREPAS CON PROTEINA + 2 JUNIOR + 2 PERROS CALIENTES + REFRESCO 1L',
-    price: 10.00,
+    price: 9.00,
     category: 'combos-familiares',
     image: 'combo-estacion',
     isSpecial: true,
